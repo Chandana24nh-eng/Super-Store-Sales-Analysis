@@ -1,10 +1,10 @@
-**Super Store Sales Analysis Dashboard | Power BI**
+**📊 Super Store Sales Analysis Dashboard | Power BI**
 
-**Project Overview**
-This project presents an interactive Super Store Sales Analysis Dashboard developed using Microsoft Power BI. 
-The objective is to analyze sales performance, profitability, customer behavior, and regional trends to generate meaningful business insights and support data-driven decision-making.
+**📌 Project Overview**
 
-**Tools & Technologies**
+This project presents an interactive Super Store Sales Analysis Dashboard developed using Microsoft Power BI. The objective is to analyze sales performance, profitability, customer behavior, and regional trends to generate meaningful business insights and support data-driven decision-making.
+
+**🛠️ Tools & Technologies**
 
 Power BI – Dashboard development and data visualization
 
@@ -14,7 +14,7 @@ DAX – Calculated measures and KPIs
 
 Excel / CSV – Data source and data preparation
 
-**Key Performance Indicators (KPIs)**
+**📈 Key Performance Indicators (KPIs)**
 
 Total Sales
 
@@ -24,7 +24,7 @@ Total Orders
 
 Average Delivery Days
 
-**Dashboard Features**
+**📊 Dashboard Features**
 
 Sales Analysis: Analyze sales performance across different time periods.
 
@@ -38,7 +38,7 @@ Payment Mode Analysis: Analyze orders based on different payment methods.
 
 Sales Forecasting: Visualize potential future sales trends.
 
-**Key Insights**
+**🔍 Key Insights**
 
 The dashboard helps identify:
 
