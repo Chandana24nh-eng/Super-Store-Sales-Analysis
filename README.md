@@ -1,4 +1,4 @@
-**📊 Super Store Sales Analysis Dashboard | Power BI**
+**📊 Super Store Sales Analysis Dashboard**
 
 **📌 Project Overview**
 
@@ -26,21 +26,21 @@ Average Delivery Days
 
 **📊 Dashboard Features**
 
-Sales Analysis: Analyze sales performance across different time periods.
+Sales Analysis : Analyze sales performance across different time periods.
 
-Category Analysis: Explore sales and profit by product category and sub-category.
+Category Analysis : Explore sales and profit by product category and sub-category.
 
-Regional Analysis: Compare sales performance across different regions and states.
+Regional Analysis : Compare sales performance across different regions and states.
 
-Customer Segmentation: Understand purchasing patterns across customer segments.
+Customer Segmentation : Understand purchasing patterns across customer segments.
 
-Payment Mode Analysis: Analyze orders based on different payment methods.
+Payment Mode Analysis : Analyze orders based on different payment methods.
 
-Sales Forecasting: Visualize potential future sales trends.
+Sales Forecasting : Visualize potential future sales trends.
 
 **🔍 Key Insights**
 
-The dashboard helps identify:
+**The dashboard helps identify:**
 
 Overall sales and profitability trends.
 
